@@ -21,7 +21,7 @@ Organizations in the checked catalog
 
 Recently healthy
 
-36
+51
 
 Successful checks within 30 days
 
@@ -39,22 +39,22 @@ Layers without a saved field and geometry comparison
 
 Latest verification
 
-2026-12-13 23:05 UTC
+2026-12-15 03:52 UTC
 
 Latest matching health report
 
-15 checked entries have no conclusive recent health result.
+0 checked entries have no conclusive recent health result.
 
 ## By publisher
 
 | Publisher | Checked entries | Last verification | Healthy | Problematic | Unverified |
 |----|----|----|----|----|----|
-| City of Clearwater | 6 | 2026-12-13health report | 5 | 1 | 0 |
-| City of St. Petersburg | 7 | 2026-12-13health report | 7 | 0 | 0 |
-| City of Tampa | 20 | 2026-12-13health report | 20 | 0 | 0 |
-| Hillsborough County | 8 | 2026-12-13health report | 0 | 0 | 8 |
-| Pinellas County | 7 | 2026-12-13health report | 0 | 0 | 7 |
-| Tampa Bay Regional Planning Council | 4 | 2026-12-13health report | 4 | 0 | 0 |
+| City of Clearwater | 6 | 2026-12-15health report | 5 | 1 | 0 |
+| City of St. Petersburg | 7 | 2026-12-15health report | 7 | 0 | 0 |
+| City of Tampa | 20 | 2026-12-15health report | 20 | 0 | 0 |
+| Hillsborough County | 8 | 2026-12-15health report | 8 | 0 | 0 |
+| Pinellas County | 7 | 2026-12-15health report | 7 | 0 | 0 |
+| Tampa Bay Regional Planning Council | 4 | 2026-12-15health report | 4 | 0 | 0 |
 
 Checked catalog entries and current verification by publisher {.table
 .tb-coverage-table}
